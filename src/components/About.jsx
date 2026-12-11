@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 const stats = [
   { value: '2+', label: 'Years Coding', glow: 'from-cyan-400 to-blue-500' },
   { value: '3', label: 'Projects', glow: 'from-violet-400 to-fuchsia-500' },
-  { value: 'CGPA 8.5', label: 'Academic Score', glow: 'from-amber-300 to-orange-500' },
+  { value: 'CGPA 7.92', label: 'Academic Score', glow: 'from-amber-300 to-orange-500' },
 ]
 
 export default function About() {
